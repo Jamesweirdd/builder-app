@@ -1,0 +1,40 @@
+name: builder_application
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management / navigation
+  get: ^4.6.5
+
+  # UI colors
+  flutter_color: ^2.1.0
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/app_logo.png
+    - assets/bg_first_sc.png
+    - assets/bg_second_sc.png
+    - assets/login_bg.png
